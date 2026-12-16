@@ -2,7 +2,7 @@
     "name": "brevia-ai/brevia-bedita",
     "description": "Brevia plugin for BEdita",
     "type": "cakephp-plugin",
-    "license": "proprietary",
+    "license": "MIT",
     "authors": [
         {
             "name": "Atlas s.r.l.",
